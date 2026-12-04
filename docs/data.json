@@ -1,109 +1,306 @@
 {
- "generated_at": "2026-12-04T05:17:25.623077+00:00",
+ "generated_at": "2026-12-04T14:57:03.551580+00:00",
  "index": "nifty50",
  "timeframe": "1d",
- "market": null,
+ "market": {
+  "open": false,
+  "status": "Closed",
+  "as_of": "04-Dec-2026 15:30",
+  "message": "Normal Market has Closed"
+ },
  "engine": "deterministic",
  "verdicts": [
   {
    "ticker": "HCLTECH.NS",
    "name": "HCL Technologies Ltd.",
-   "price": 1430.0,
+   "price": 1438.8,
    "verdict": "BUY",
-   "confidence": 5,
+   "confidence": 6,
    "levels": {
-    "entry": 1395.12,
+    "entry": 1395.57,
     "entry_basis": "pullback to the 20-bar average",
     "target": 1780.1,
     "target_basis": "top of the 52-week range",
-    "stop": 1349.51,
+    "stop": 1349.68,
     "stop_basis": "50-bar average",
-    "upside_pct": 27.59,
-    "downside_pct": -3.27,
-    "risk_reward": 8.44
+    "upside_pct": 27.55,
+    "downside_pct": -3.29,
+    "risk_reward": 8.38
    }
   },
   {
-   "ticker": "AXISBANK.NS",
-   "name": "Axis Bank Ltd.",
-   "price": 1455.4,
+   "ticker": "ULTRACEMCO.NS",
+   "name": "UltraTech Cement Ltd.",
+   "price": 11869.0,
    "verdict": "BUY",
    "confidence": 6,
    "levels": {
-    "entry": 1374.5,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 1600.5,
+    "entry": 11869.0,
+    "entry_basis": "at market, price is already at or below the 20-bar average",
+    "target": 13644.28,
     "target_basis": "analyst consensus target",
-    "stop": 1289.35,
+    "stop": 11561.68,
     "stop_basis": "50-bar average",
-    "upside_pct": 16.44,
-    "downside_pct": -6.19,
-    "risk_reward": 2.65
+    "upside_pct": 14.96,
+    "downside_pct": -2.59,
+    "risk_reward": 5.78
    }
   },
   {
-   "ticker": "KOTAKBANK.NS",
-   "name": "Kotak Mahindra Bank Ltd.",
-   "price": 532.0,
-   "verdict": "SELL",
-   "confidence": 6,
-   "levels": null
-  },
-  {
-   "ticker": "TECHM.NS",
-   "name": "Tech Mahindra Ltd.",
-   "price": 918.85,
+   "ticker": "BAJFINANCE.NS",
+   "name": "Bajaj Finance Ltd.",
+   "price": 1060.5,
    "verdict": "BUY",
    "confidence": 6,
    "levels": {
-    "entry": 899.57,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 952.45,
-    "target_basis": "top of the 52-week range",
-    "stop": 853.99,
-    "stop_basis": "50-bar average",
-    "upside_pct": 5.88,
-    "downside_pct": -5.07,
-    "risk_reward": 1.16
-   }
-  },
-  {
-   "ticker": "APOLLOHOSP.NS",
-   "name": "Apollo Hospitals Enterprise Ltd.",
-   "price": 9321.5,
-   "verdict": "BUY",
-   "confidence": 6,
-   "levels": {
-    "entry": 8869.73,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 9994.83,
+    "entry": 1060.5,
+    "entry_basis": "at market, price is already at or below the 20-bar average",
+    "target": 1172.71,
     "target_basis": "analyst consensus target",
-    "stop": 8450.4,
+    "stop": 1015.12,
     "stop_basis": "50-bar average",
-    "upside_pct": 12.68,
-    "downside_pct": -4.73,
-    "risk_reward": 2.68
+    "upside_pct": 10.58,
+    "downside_pct": -4.28,
+    "risk_reward": 2.47
    }
   },
   {
    "ticker": "TRENT.NS",
    "name": "Trent Ltd.",
-   "price": 3376.1,
+   "price": 3354.3,
    "verdict": "BUY",
-   "confidence": 5,
+   "confidence": 6,
    "levels": {
-    "entry": 3242.03,
+    "entry": 3240.94,
     "entry_basis": "pullback to the 20-bar average",
     "target": 3424.54,
     "target_basis": "analyst consensus target",
-    "stop": 2998.15,
+    "stop": 2997.72,
     "stop_basis": "50-bar average",
-    "upside_pct": 5.63,
-    "downside_pct": -7.52,
+    "upside_pct": 5.67,
+    "downside_pct": -7.5,
     "risk_reward": 0.75
    }
+  },
+  {
+   "ticker": "AXISBANK.NS",
+   "name": "Axis Bank Ltd.",
+   "price": 1443.0,
+   "verdict": "BUY",
+   "confidence": 8,
+   "levels": {
+    "entry": 1373.88,
+    "entry_basis": "pullback to the 20-bar average",
+    "target": 1600.5,
+    "target_basis": "analyst consensus target",
+    "stop": 1289.1,
+    "stop_basis": "50-bar average",
+    "upside_pct": 16.49,
+    "downside_pct": -6.17,
+    "risk_reward": 2.67
+   }
+  },
+  {
+   "ticker": "KOTAKBANK.NS",
+   "name": "Kotak Mahindra Bank Ltd.",
+   "price": 529.95,
+   "verdict": "HOLD",
+   "confidence": 4,
+   "levels": null
   }
  ],
- "sectors": [],
- "flows": []
+ "sectors": [
+  {
+   "symbol": "NIFTY IT",
+   "label": "IT",
+   "last": 32923.9,
+   "variation": 626.95,
+   "percent_change": 1.94,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY PSU BANK",
+   "label": "PSU BANK",
+   "last": 9596.7,
+   "variation": 182.9,
+   "percent_change": 1.94,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY PVT BANK",
+   "label": "PVT BANK",
+   "last": 31846.1,
+   "variation": 452.8,
+   "percent_change": 1.44,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY BANK",
+   "label": "BANK",
+   "last": 64118.75,
+   "variation": 843.05,
+   "percent_change": 1.33,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY FMCG",
+   "label": "FMCG",
+   "last": 49210.1,
+   "variation": 408.95,
+   "percent_change": 0.84,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MS FIN SERV",
+   "label": "MS FIN SERV",
+   "last": 22553.45,
+   "variation": 142.8,
+   "percent_change": 0.64,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY OIL AND GAS",
+   "label": "OIL AND GAS",
+   "last": 11315.05,
+   "variation": 56.6,
+   "percent_change": 0.5,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MS IT TELCM",
+   "label": "MS IT TELCM",
+   "last": 10096.35,
+   "variation": 37.95,
+   "percent_change": 0.38,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY REITS REALTY",
+   "label": "REITS REALTY",
+   "last": 1945.95,
+   "variation": 6.6,
+   "percent_change": 0.34,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY FINSRV25 50",
+   "label": "FINSRV25 50",
+   "last": 30532.65,
+   "variation": 69.7,
+   "percent_change": 0.23,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MEDIA",
+   "label": "MEDIA",
+   "last": 1692.7,
+   "variation": 1.75,
+   "percent_change": 0.1,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY REALTY",
+   "label": "REALTY",
+   "last": 954.85,
+   "variation": 1,
+   "percent_change": 0.1,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MIDSML HLTH",
+   "label": "MIDSML HLTH",
+   "last": 56838.65,
+   "variation": -1.1,
+   "percent_change": 0,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY PHARMA",
+   "label": "PHARMA",
+   "last": 29840.55,
+   "variation": -50.25,
+   "percent_change": -0.17,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY METAL",
+   "label": "METAL",
+   "last": 11801.2,
+   "variation": -22.6,
+   "percent_change": -0.19,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY500 HEALTH",
+   "label": "NIFTY500 HEALTH",
+   "last": 23756.5,
+   "variation": -77,
+   "percent_change": -0.32,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY HEALTHCARE",
+   "label": "HEALTHCARE",
+   "last": 18237.3,
+   "variation": -77.45,
+   "percent_change": -0.42,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY CHEMICALS",
+   "label": "CHEMICALS",
+   "last": 29162.5,
+   "variation": -169.8,
+   "percent_change": -0.58,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY AUTO",
+   "label": "AUTO",
+   "last": 27954.1,
+   "variation": -174.8,
+   "percent_change": -0.62,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY FINSEREXBNK",
+   "label": "FINSEREXBNK",
+   "last": 32011.8,
+   "variation": -209.5,
+   "percent_change": -0.65,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY CONSR DURBL",
+   "label": "CONSR DURBL",
+   "last": 37723.65,
+   "variation": -456.9,
+   "percent_change": -1.2,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY CEMENT",
+   "label": "CEMENT",
+   "last": 14031.65,
+   "variation": -255.7,
+   "percent_change": -1.79,
+   "drillable": false
+  }
+ ],
+ "flows": [
+  {
+   "category": "DII",
+   "date": "04-Dec-2026",
+   "buy": 16147.01,
+   "sell": 15403.82,
+   "net": 743.19
+  },
+  {
+   "category": "FII/FPI",
+   "date": "04-Dec-2026",
+   "buy": 12452.48,
+   "sell": 12908.79,
+   "net": -456.31
+  }
+ ]
 }
