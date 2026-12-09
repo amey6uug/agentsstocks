@@ -1,306 +1,286 @@
 {
- "generated_at": "2026-12-08T15:34:10.270144+00:00",
+ "generated_at": "2026-12-09T17:58:18.660607+00:00",
  "index": "nifty50",
  "timeframe": "1d",
  "market": {
   "open": false,
   "status": "Closed",
-  "as_of": "08-Dec-2026 15:40",
+  "as_of": "09-Dec-2026 15:40",
   "message": "Normal Market has Closed"
  },
  "engine": "deterministic",
  "verdicts": [
   {
-   "ticker": "TITAN.NS",
-   "name": "Titan Company Ltd.",
-   "price": 4828.7,
-   "verdict": "BUY",
-   "confidence": 9,
-   "levels": {
-    "entry": 4745.56,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 5516.63,
-    "target_basis": "analyst consensus target",
-    "stop": 4614.25,
-    "stop_basis": "50-bar average",
-    "upside_pct": 16.25,
-    "downside_pct": -2.77,
-    "risk_reward": 5.87
-   }
+   "ticker": "ETERNAL.NS",
+   "name": "Eternal Ltd.",
+   "price": 402.35,
+   "verdict": "HOLD",
+   "confidence": 4,
+   "levels": null
   },
   {
    "ticker": "HCLTECH.NS",
    "name": "HCL Technologies Ltd.",
-   "price": 1555.0,
-   "verdict": "BUY",
-   "confidence": 6,
-   "levels": {
-    "entry": 1405.39,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 1780.1,
-    "target_basis": "top of the 52-week range",
-    "stop": 1360.48,
-    "stop_basis": "50-bar average",
-    "upside_pct": 26.66,
-    "downside_pct": -3.2,
-    "risk_reward": 8.34
-   }
-  },
-  {
-   "ticker": "BEL.NS",
-   "name": "Bharat Electronics Ltd.",
-   "price": 409.25,
-   "verdict": "BUY",
-   "confidence": 9,
-   "levels": {
-    "entry": 407.04,
-    "entry_basis": "pullback to the 20-bar average",
-    "target": 496.78,
-    "target_basis": "analyst consensus target",
-    "stop": 390.11,
-    "stop_basis": "50-bar average",
-    "upside_pct": 22.05,
-    "downside_pct": -4.16,
-    "risk_reward": 5.3
-   }
-  },
-  {
-   "ticker": "ULTRACEMCO.NS",
-   "name": "UltraTech Cement Ltd.",
-   "price": 12307.0,
-   "verdict": "BUY",
-   "confidence": 7,
-   "levels": {
-    "entry": 12307.0,
-    "entry_basis": "at market, price is already at or below the 20-bar average",
-    "target": 13644.28,
-    "target_basis": "analyst consensus target",
-    "stop": 11606.12,
-    "stop_basis": "50-bar average",
-    "upside_pct": 10.87,
-    "downside_pct": -5.69,
-    "risk_reward": 1.91
-   }
-  },
-  {
-   "ticker": "BAJAJFINSV.NS",
-   "name": "Bajaj Finserv Ltd.",
-   "price": 1834.3,
-   "verdict": "BUY",
-   "confidence": 7,
-   "levels": {
-    "entry": 1834.3,
-    "entry_basis": "at market, price is already at or below the 20-bar average",
-    "target": 2214.86,
-    "target_basis": "analyst consensus target",
-    "stop": 1777.09,
-    "stop_basis": "50-bar average",
-    "upside_pct": 20.75,
-    "downside_pct": -3.12,
-    "risk_reward": 6.65
-   }
-  },
-  {
-   "ticker": "TATASTEEL.NS",
-   "name": "Tata Steel Ltd.",
-   "price": 165.6,
+   "price": 1604.6,
    "verdict": "HOLD",
    "confidence": 4,
    "levels": null
+  },
+  {
+   "ticker": "POWERGRID.NS",
+   "name": "Power Grid Corporation of India Ltd.",
+   "price": 269.0,
+   "verdict": "BUY",
+   "confidence": 8,
+   "levels": {
+    "entry": 265.05,
+    "entry_basis": "pullback to the 20-bar average",
+    "target": 311.24,
+    "target_basis": "analyst consensus target",
+    "stop": 259.21,
+    "stop_basis": "50-bar average",
+    "upside_pct": 17.43,
+    "downside_pct": -2.2,
+    "risk_reward": 7.91
+   }
+  },
+  {
+   "ticker": "ADANIENT.NS",
+   "name": "Adani Enterprises Ltd.",
+   "price": 2514.0,
+   "verdict": "HOLD",
+   "confidence": 4,
+   "levels": null
+  },
+  {
+   "ticker": "INFY.NS",
+   "name": "Infosys Ltd.",
+   "price": 1252.8,
+   "verdict": "BUY",
+   "confidence": 7,
+   "levels": {
+    "entry": 1156.65,
+    "entry_basis": "pullback to the 20-bar average",
+    "target": 1193.85,
+    "target_basis": "analyst consensus target",
+    "stop": 1119.97,
+    "stop_basis": "50-bar average",
+    "upside_pct": 3.22,
+    "downside_pct": -3.17,
+    "risk_reward": 1.01
+   }
+  },
+  {
+   "ticker": "BSE.NS",
+   "name": "BSE Ltd.",
+   "price": 4114.5,
+   "verdict": "BUY",
+   "confidence": 8,
+   "levels": {
+    "entry": 3940.92,
+    "entry_basis": "pullback to the 20-bar average",
+    "target": 4024.1,
+    "target_basis": "analyst consensus target",
+    "stop": 3605.68,
+    "stop_basis": "50-bar average",
+    "upside_pct": 2.11,
+    "downside_pct": -8.51,
+    "risk_reward": 0.25
+   }
   }
  ],
  "sectors": [
   {
-   "symbol": "NIFTY CONSR DURBL",
-   "label": "CONSR DURBL",
-   "last": 39164.25,
-   "variation": 840.3,
-   "percent_change": 2.18,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY REALTY",
-   "label": "REALTY",
-   "last": 953.95,
-   "variation": 18.95,
-   "percent_change": 2,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY CHEMICALS",
-   "label": "CHEMICALS",
-   "last": 29953.35,
-   "variation": 529.6,
-   "percent_change": 1.76,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY AUTO",
-   "label": "AUTO",
-   "last": 28404.8,
-   "variation": 285.45,
-   "percent_change": 1.02,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY CEMENT",
-   "label": "CEMENT",
-   "last": 14162.05,
-   "variation": 136.5,
-   "percent_change": 0.95,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY REITS REALTY",
-   "label": "REITS REALTY",
-   "last": 1946.85,
-   "variation": 16.65,
-   "percent_change": 0.92,
-   "drillable": false
-  },
-  {
    "symbol": "NIFTY IT",
    "label": "IT",
-   "last": 34655.9,
-   "variation": 211.95,
-   "percent_change": 0.62,
+   "last": 35143.75,
+   "variation": 487.85,
+   "percent_change": 1.41,
    "drillable": true
   },
   {
-   "symbol": "NIFTY MS FIN SERV",
-   "label": "MS FIN SERV",
-   "last": 22632.55,
-   "variation": 99.8,
-   "percent_change": 0.44,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY OIL AND GAS",
-   "label": "OIL AND GAS",
-   "last": 11401.1,
-   "variation": 37.6,
-   "percent_change": 0.33,
+   "symbol": "NIFTY PSU BANK",
+   "label": "PSU BANK",
+   "last": 9798.75,
+   "variation": 131.25,
+   "percent_change": 1.36,
    "drillable": true
-  },
-  {
-   "symbol": "NIFTY FINSEREXBNK",
-   "label": "FINSEREXBNK",
-   "last": 32167.5,
-   "variation": 66.85,
-   "percent_change": 0.2,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY FINSRV25 50",
-   "label": "FINSRV25 50",
-   "last": 30643.5,
-   "variation": 48.65,
-   "percent_change": 0.18,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY METAL",
-   "label": "METAL",
-   "last": 11999.2,
-   "variation": 21.8,
-   "percent_change": 0.13,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY FMCG",
-   "label": "FMCG",
-   "last": 49675.6,
-   "variation": 52.15,
-   "percent_change": 0.1,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY MIDSML HLTH",
-   "label": "MIDSML HLTH",
-   "last": 57867.85,
-   "variation": 11.15,
-   "percent_change": 0.03,
-   "drillable": false
   },
   {
    "symbol": "NIFTY MS IT TELCM",
    "label": "MS IT TELCM",
-   "last": 10444.5,
-   "variation": 2.2,
-   "percent_change": -0.03,
+   "last": 10554.8,
+   "variation": 110.3,
+   "percent_change": 1.06,
    "drillable": false
   },
   {
-   "symbol": "NIFTY HEALTHCARE",
-   "label": "HEALTHCARE",
-   "last": 18467.8,
-   "variation": -11.25,
-   "percent_change": -0.08,
-   "drillable": true
+   "symbol": "NIFTY MS FIN SERV",
+   "label": "MS FIN SERV",
+   "last": 22715.95,
+   "variation": 83.4,
+   "percent_change": 0.37,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY FINSEREXBNK",
+   "label": "FINSEREXBNK",
+   "last": 32271.45,
+   "variation": 103.95,
+   "percent_change": 0.32,
+   "drillable": false
   },
   {
    "symbol": "NIFTY PHARMA",
    "label": "PHARMA",
-   "last": 30304.95,
-   "variation": -33.65,
-   "percent_change": -0.1,
+   "last": 30390.9,
+   "variation": 85.95,
+   "percent_change": 0.28,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY HEALTHCARE",
+   "label": "HEALTHCARE",
+   "last": 18510.1,
+   "variation": 42.3,
+   "percent_change": 0.23,
    "drillable": true
   },
   {
    "symbol": "NIFTY BANK",
    "label": "BANK",
-   "last": 64155.65,
-   "variation": -109.95,
-   "percent_change": -0.17,
+   "last": 64295.95,
+   "variation": 140.3,
+   "percent_change": 0.22,
    "drillable": true
   },
   {
    "symbol": "NIFTY500 HEALTH",
    "label": "NIFTY500 HEALTH",
-   "last": 24059.1,
-   "variation": -43.95,
-   "percent_change": -0.17,
+   "last": 24111.4,
+   "variation": 52.3,
+   "percent_change": 0.22,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY MIDSML HLTH",
+   "label": "MIDSML HLTH",
+   "last": 57967.2,
+   "variation": 99.35,
+   "percent_change": 0.17,
    "drillable": false
   },
   {
    "symbol": "NIFTY PVT BANK",
    "label": "PVT BANK",
-   "last": 31731.2,
-   "variation": -77.9,
-   "percent_change": -0.24,
+   "last": 31702.9,
+   "variation": -28.3,
+   "percent_change": -0.09,
    "drillable": false
-  },
-  {
-   "symbol": "NIFTY PSU BANK",
-   "label": "PSU BANK",
-   "last": 9667.5,
-   "variation": -33.55,
-   "percent_change": -0.34,
-   "drillable": true
   },
   {
    "symbol": "NIFTY MEDIA",
    "label": "MEDIA",
-   "last": 1679.05,
-   "variation": -16.55,
-   "percent_change": -1.04,
+   "last": 1676.55,
+   "variation": -2.5,
+   "percent_change": -0.15,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY REITS REALTY",
+   "label": "REITS REALTY",
+   "last": 1942.6,
+   "variation": -4.25,
+   "percent_change": -0.22,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY OIL AND GAS",
+   "label": "OIL AND GAS",
+   "last": 11371.9,
+   "variation": -29.2,
+   "percent_change": -0.26,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY FINSRV25 50",
+   "label": "FINSRV25 50",
+   "last": 30627.55,
+   "variation": -15.95,
+   "percent_change": -0.28,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY CHEMICALS",
+   "label": "CHEMICALS",
+   "last": 29819.75,
+   "variation": -133.6,
+   "percent_change": -0.45,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY METAL",
+   "label": "METAL",
+   "last": 11939.25,
+   "variation": -59.95,
+   "percent_change": -0.5,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY AUTO",
+   "label": "AUTO",
+   "last": 28259,
+   "variation": -145.8,
+   "percent_change": -0.51,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY CEMENT",
+   "label": "CEMENT",
+   "last": 14051.95,
+   "variation": -110.1,
+   "percent_change": -0.78,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY FMCG",
+   "label": "FMCG",
+   "last": 49262.65,
+   "variation": -412.95,
+   "percent_change": -0.83,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY REALTY",
+   "label": "REALTY",
+   "last": 942.15,
+   "variation": -11.8,
+   "percent_change": -1.24,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY CONSR DURBL",
+   "label": "CONSR DURBL",
+   "last": 38509.15,
+   "variation": -655.1,
+   "percent_change": -1.67,
    "drillable": true
   }
  ],
  "flows": [
   {
    "category": "DII",
-   "date": "08-Dec-2026",
-   "buy": 30565.22,
-   "sell": 15685.82,
-   "net": 14879.4
+   "date": "09-Dec-2026",
+   "buy": 14969.54,
+   "sell": 15623.98,
+   "net": -654.44
   },
   {
    "category": "FII/FPI",
-   "date": "08-Dec-2026",
-   "buy": 18907.62,
-   "sell": 29138.01,
-   "net": -10230.39
+   "date": "09-Dec-2026",
+   "buy": 21051.96,
+   "sell": 17639.73,
+   "net": 3412.23
   }
  ]
 }
