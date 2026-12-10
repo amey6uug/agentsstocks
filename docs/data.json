@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T17:58:18.660607+00:00",
+ "generated_at": "2026-12-10T19:46:31.431723+00:00",
  "index": "nifty50",
  "timeframe": "1d",
  "market": {
   "open": false,
   "status": "Closed",
-  "as_of": "09-Dec-2026 15:40",
+  "as_of": "10-Dec-2026 15:40",
   "message": "Normal Market has Closed"
  },
  "engine": "deterministic",
@@ -91,196 +91,196 @@
  ],
  "sectors": [
   {
-   "symbol": "NIFTY IT",
-   "label": "IT",
-   "last": 35143.75,
-   "variation": 487.85,
-   "percent_change": 1.41,
+   "symbol": "NIFTY CHEMICALS",
+   "label": "CHEMICALS",
+   "last": 29832.05,
+   "variation": 9.05,
+   "percent_change": 0.03,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY AUTO",
+   "label": "AUTO",
+   "last": 28235.9,
+   "variation": -23.1,
+   "percent_change": -0.08,
    "drillable": true
   },
   {
    "symbol": "NIFTY PSU BANK",
    "label": "PSU BANK",
-   "last": 9798.75,
-   "variation": 131.25,
-   "percent_change": 1.36,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY MS IT TELCM",
-   "label": "MS IT TELCM",
-   "last": 10554.8,
-   "variation": 110.3,
-   "percent_change": 1.06,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY MS FIN SERV",
-   "label": "MS FIN SERV",
-   "last": 22715.95,
-   "variation": 83.4,
-   "percent_change": 0.37,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY FINSEREXBNK",
-   "label": "FINSEREXBNK",
-   "last": 32271.45,
-   "variation": 103.95,
-   "percent_change": 0.32,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY PHARMA",
-   "label": "PHARMA",
-   "last": 30390.9,
-   "variation": 85.95,
-   "percent_change": 0.28,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY HEALTHCARE",
-   "label": "HEALTHCARE",
-   "last": 18510.1,
-   "variation": 42.3,
-   "percent_change": 0.23,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY BANK",
-   "label": "BANK",
-   "last": 64295.95,
-   "variation": 140.3,
-   "percent_change": 0.22,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY500 HEALTH",
-   "label": "NIFTY500 HEALTH",
-   "last": 24111.4,
-   "variation": 52.3,
-   "percent_change": 0.22,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY MIDSML HLTH",
-   "label": "MIDSML HLTH",
-   "last": 57967.2,
-   "variation": 99.35,
-   "percent_change": 0.17,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY PVT BANK",
-   "label": "PVT BANK",
-   "last": 31702.9,
-   "variation": -28.3,
+   "last": 9790.1,
+   "variation": -8.55,
    "percent_change": -0.09,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY MEDIA",
-   "label": "MEDIA",
-   "last": 1676.55,
-   "variation": -2.5,
-   "percent_change": -0.15,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY REITS REALTY",
-   "label": "REITS REALTY",
-   "last": 1942.6,
-   "variation": -4.25,
-   "percent_change": -0.22,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY OIL AND GAS",
-   "label": "OIL AND GAS",
-   "last": 11371.9,
-   "variation": -29.2,
-   "percent_change": -0.26,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY FINSRV25 50",
-   "label": "FINSRV25 50",
-   "last": 30627.55,
-   "variation": -15.95,
-   "percent_change": -0.28,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY CHEMICALS",
-   "label": "CHEMICALS",
-   "last": 29819.75,
-   "variation": -133.6,
-   "percent_change": -0.45,
-   "drillable": false
-  },
-  {
-   "symbol": "NIFTY METAL",
-   "label": "METAL",
-   "last": 11939.25,
-   "variation": -59.95,
-   "percent_change": -0.5,
-   "drillable": true
-  },
-  {
-   "symbol": "NIFTY AUTO",
-   "label": "AUTO",
-   "last": 28259,
-   "variation": -145.8,
-   "percent_change": -0.51,
    "drillable": true
   },
   {
    "symbol": "NIFTY CEMENT",
    "label": "CEMENT",
-   "last": 14051.95,
-   "variation": -110.1,
-   "percent_change": -0.78,
+   "last": 14005.05,
+   "variation": -50.8,
+   "percent_change": -0.36,
    "drillable": false
+  },
+  {
+   "symbol": "NIFTY PHARMA",
+   "label": "PHARMA",
+   "last": 30259,
+   "variation": -133.1,
+   "percent_change": -0.44,
+   "drillable": true
   },
   {
    "symbol": "NIFTY FMCG",
    "label": "FMCG",
-   "last": 49262.65,
-   "variation": -412.95,
-   "percent_change": -0.83,
+   "last": 49034.35,
+   "variation": -227.45,
+   "percent_change": -0.46,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY500 HEALTH",
+   "label": "NIFTY500 HEALTH",
+   "last": 23978.35,
+   "variation": -136.05,
+   "percent_change": -0.56,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY REITS REALTY",
+   "label": "REITS REALTY",
+   "last": 1931.95,
+   "variation": -10.95,
+   "percent_change": -0.56,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY HEALTHCARE",
+   "label": "HEALTHCARE",
+   "last": 18401.7,
+   "variation": -107.5,
+   "percent_change": -0.58,
    "drillable": true
   },
   {
    "symbol": "NIFTY REALTY",
    "label": "REALTY",
-   "last": 942.15,
-   "variation": -11.8,
-   "percent_change": -1.24,
+   "last": 936,
+   "variation": -6.05,
+   "percent_change": -0.64,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MIDSML HLTH",
+   "label": "MIDSML HLTH",
+   "last": 57606.5,
+   "variation": -373.1,
+   "percent_change": -0.64,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY BANK",
+   "label": "BANK",
+   "last": 63869.55,
+   "variation": -426.4,
+   "percent_change": -0.66,
    "drillable": true
   },
   {
    "symbol": "NIFTY CONSR DURBL",
    "label": "CONSR DURBL",
-   "last": 38509.15,
-   "variation": -655.1,
-   "percent_change": -1.67,
+   "last": 38247.2,
+   "variation": -259.35,
+   "percent_change": -0.67,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY PVT BANK",
+   "label": "PVT BANK",
+   "last": 31461.35,
+   "variation": -241.55,
+   "percent_change": -0.76,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY FINSRV25 50",
+   "label": "FINSRV25 50",
+   "last": 30371.55,
+   "variation": -256,
+   "percent_change": -0.84,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MS FIN SERV",
+   "label": "MS FIN SERV",
+   "last": 22510.3,
+   "variation": -205.5,
+   "percent_change": -0.9,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY FINSEREXBNK",
+   "label": "FINSEREXBNK",
+   "last": 31972.1,
+   "variation": -296.6,
+   "percent_change": -0.92,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY OIL AND GAS",
+   "label": "OIL AND GAS",
+   "last": 11200.9,
+   "variation": -166,
+   "percent_change": -1.46,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY METAL",
+   "label": "METAL",
+   "last": 11744.85,
+   "variation": -193.65,
+   "percent_change": -1.62,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MS IT TELCM",
+   "label": "MS IT TELCM",
+   "last": 10366.25,
+   "variation": -190.65,
+   "percent_change": -1.81,
+   "drillable": false
+  },
+  {
+   "symbol": "NIFTY IT",
+   "label": "IT",
+   "last": 34495.1,
+   "variation": -648.65,
+   "percent_change": -1.85,
+   "drillable": true
+  },
+  {
+   "symbol": "NIFTY MEDIA",
+   "label": "MEDIA",
+   "last": 1646.75,
+   "variation": -32.1,
+   "percent_change": -1.91,
    "drillable": true
   }
  ],
  "flows": [
   {
    "category": "DII",
-   "date": "09-Dec-2026",
-   "buy": 14969.54,
-   "sell": 15623.98,
-   "net": -654.44
+   "date": "10-Dec-2026",
+   "buy": 18962.28,
+   "sell": 15017.89,
+   "net": 3944.39
   },
   {
    "category": "FII/FPI",
-   "date": "09-Dec-2026",
-   "buy": 21051.96,
-   "sell": 17639.73,
-   "net": 3412.23
+   "date": "10-Dec-2026",
+   "buy": 19896.43,
+   "sell": 14910.87,
+   "net": 4985.56
   }
  ]
 }
