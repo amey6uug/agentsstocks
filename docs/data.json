@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24T11:35:40.365341+00:00",
+ "generated_at": "2026-12-25T11:36:05.254105+00:00",
  "index": "nifty50",
  "timeframe": "1d",
  "market": {
   "open": false,
-  "status": "Closed",
+  "status": "Close",
   "as_of": "24-Dec-2026 15:40",
-  "message": "Normal Market has Closed"
+  "message": "Market is Closed"
  },
  "engine": "deterministic",
  "verdicts": [
@@ -290,17 +290,17 @@
  "flows": [
   {
    "category": "DII",
-   "date": "23-Dec-2026",
-   "buy": 12905.22,
-   "sell": 12744.72,
-   "net": 160.5
+   "date": "24-Dec-2026",
+   "buy": 14492.91,
+   "sell": 12281.71,
+   "net": 2211.2
   },
   {
    "category": "FII/FPI",
-   "date": "23-Dec-2026",
-   "buy": 10367.89,
-   "sell": 10353.56,
-   "net": 14.33
+   "date": "24-Dec-2026",
+   "buy": 7177.25,
+   "sell": 9032.4,
+   "net": -1855.15
   }
  ]
 }
